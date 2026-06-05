@@ -1,0 +1,11 @@
+body {
+    background: rgb(244, 244, 255);
+}
+
+.card {
+    border-radius: 20px;
+}
+
+.blockquote {
+    font-size: 1.4rem;
+}
